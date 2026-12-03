@@ -99,3 +99,15 @@ Os resultados justificam a execução de **um piloto restrito e de baixo risco**
    python app_piloto_avancado.py
    ```
 3. Utilize os botões superiores (**Teste PII**, **Teste LGPD Saúde**, **Teste Urgência Prova**) para validar o mascaramento de dados pessoais, o bloqueio preventivo de dados sensíveis, a revisão humana obrigatória e o acionamento do **Kill Switch**.
+
+## 6. Vídeo e repositório
+### Vídeo
+1. https://www.youtube.com/watch?v=4vyzt9EDjJ4
+### Arquivos GitHub
+1. https://github.com/AtiDesign/p1_avancado
+2. https://github.com/AtiDesign/p1_avancado/blob/main/README.md
+3. https://github.com/AtiDesign/p1_avancado/blob/main/memorando_tecnico.md
+4. https://github.com/AtiDesign/p1_avancado/releases/tag/vv01
+### Arquivos GitHub básico e intermediário
+1. https://github.com/AtiDesign/p1_basico/blob/main/README.md
+2. https://github.com/AtiDesign/p1_intermediario/blob/main/README.md
